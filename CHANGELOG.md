@@ -8,6 +8,7 @@ Each line is a model and its revision in manifest.json. / 各行は型番と man
 - BCPC162613 r1: added
 - BCPK101507 r1: added
 - BCPK101508 r1: added
+- SPCP131804 r1: added
 - SPCP181813 r1: added
 
 ## 2026-11-27
