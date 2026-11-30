@@ -104,6 +104,8 @@ Hinge axes, opening angles and revisions are in [manifest.json](manifest.json); 
 | [BCPC304018](models/BCPC/BCPC304018/) | 300 × 400 × 181 | Light gray | [BCPC304018S](models/BCPC/BCPC304018/BCPC304018S.step) |
 | [BCPK091207](models/BCPK/BCPK091207/) | 90 × 120 × 70 | Light gray<br>Clear cover | [BCPK091207S](models/BCPK/BCPK091207/BCPK091207S.step)<br>[BCPK091207T](models/BCPK/BCPK091207/BCPK091207T.step) |
 | [BCPK091208](models/BCPK/BCPK091208/) | 90 × 120 × 85 | Light gray<br>Clear cover | [BCPK091208S](models/BCPK/BCPK091208/BCPK091208S.step)<br>[BCPK091208T](models/BCPK/BCPK091208/BCPK091208T.step) |
+| [BCPK101507](models/BCPK/BCPK101507/) | 100 × 150 × 70 | Light gray<br>Clear cover | [BCPK101507S](models/BCPK/BCPK101507/BCPK101507S.step)<br>[BCPK101507T](models/BCPK/BCPK101507/BCPK101507T.step) |
+| [BCPK101508](models/BCPK/BCPK101508/) | 100 × 150 × 85 | Light gray<br>Clear cover | [BCPK101508S](models/BCPK/BCPK101508/BCPK101508S.step)<br>[BCPK101508T](models/BCPK/BCPK101508/BCPK101508T.step) |
 | [BCPK112110](models/BCPK/BCPK112110/) | 110 × 210 × 100 | Light gray<br>Clear cover | [BCPK112110S](models/BCPK/BCPK112110/BCPK112110S.step)<br>[BCPK112110T](models/BCPK/BCPK112110/BCPK112110T.step) |
 | [BCPK131808](models/BCPK/BCPK131808/) | 135 × 185 × 85.5 | Light gray<br>Clear cover | [BCPK131808S](models/BCPK/BCPK131808/BCPK131808S.step)<br>[BCPK131808T](models/BCPK/BCPK131808/BCPK131808T.step) |
 | [BCPK131810](models/BCPK/BCPK131810/) | 135 × 185 × 100.5 | Light gray<br>Clear cover | [BCPK131810S](models/BCPK/BCPK131810/BCPK131810S.step)<br>[BCPK131810T](models/BCPK/BCPK131810/BCPK131810T.step) |
