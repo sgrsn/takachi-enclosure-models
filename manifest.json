@@ -15043,6 +15043,96 @@
         }
       ]
     },
+    "SPCP131813": {
+      "revision": "r1",
+      "series": "SPCP",
+      "source": {
+        "commit": "8d7ecae4d27e84a9c23f006157c471e4207a1200",
+        "verified": "2026-12-07",
+        "drawing_date": "2025-11-19"
+      },
+      "catalog_dimensions": {
+        "W": {
+          "mm": 125.0,
+          "axis": "Y"
+        },
+        "D": {
+          "mm": 175.0,
+          "axis": "X"
+        },
+        "H": {
+          "mm": 125.0,
+          "axis": "Z"
+        }
+      },
+      "overall_bbox": {
+        "min": [
+          -87.5,
+          -62.5,
+          -1.0
+        ],
+        "max": [
+          87.5,
+          62.5,
+          124.0
+        ]
+      },
+      "hinge": null,
+      "variants": [
+        {
+          "model": "SPCP131813G",
+          "color": {
+            "en": "White gray",
+            "ja": "ホワイトグレー"
+          },
+          "parts": [
+            {
+              "name": "SPCP131813G_Base",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "SPCP131813G_TopCover",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "SPCP131813G_Gasket",
+              "color": "#202020",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/SPCP/SPCP131813/SPCP131813G.step",
+          "sha256": "14f8d4aff86e439f98a3ec53aa834e20d2f3d6923d6080feae6cbdf6b43e7a4f"
+        },
+        {
+          "model": "SPCP131813T",
+          "color": {
+            "en": "Clear cover",
+            "ja": "透明カバー"
+          },
+          "parts": [
+            {
+              "name": "SPCP131813T_Base",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "SPCP131813T_TopCover",
+              "color": "#E8F2FA",
+              "alpha": 0.35
+            },
+            {
+              "name": "SPCP131813T_Gasket",
+              "color": "#202020",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/SPCP/SPCP131813/SPCP131813T.step",
+          "sha256": "17e12496d9ad506130c6bdb60b4e6126754c58d9f56b06a3dc05f6523aaa7c97"
+        }
+      ]
+    },
     "SPCP181808": {
       "revision": "r1",
       "series": "SPCP",
