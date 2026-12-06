@@ -138,6 +138,7 @@ Hinge axes, opening angles and revisions are in [manifest.json](manifest.json); 
 | [SPCP181813](models/SPCP/SPCP181813/) | 175 × 175 × 125 | White gray<br>Clear cover | [SPCP181813G](models/SPCP/SPCP181813/SPCP181813G.step)<br>[SPCP181813T](models/SPCP/SPCP181813/SPCP181813T.step) |
 | [SPCP182508](models/SPCP/SPCP182508/) | 175 × 250 × 75 | White gray<br>Clear cover | [SPCP182508G](models/SPCP/SPCP182508/SPCP182508G.step)<br>[SPCP182508T](models/SPCP/SPCP182508/SPCP182508T.step) |
 | [SPCP182510](models/SPCP/SPCP182510/) | 175 × 250 × 100 | White gray<br>Clear cover | [SPCP182510G](models/SPCP/SPCP182510/SPCP182510G.step)<br>[SPCP182510T](models/SPCP/SPCP182510/SPCP182510T.step) |
+| [WPCP203013](models/WPCP/WPCP203013/) | 200 × 300 × 132 | White gray<br>Clear cover | [WPCP203013G](models/WPCP/WPCP203013/WPCP203013G.step)<br>[WPCP203013T](models/WPCP/WPCP203013/WPCP203013T.step) |
 <!-- models:end -->
 
 ## Feedback

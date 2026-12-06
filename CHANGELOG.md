@@ -6,6 +6,7 @@ Each line is a model and its revision in manifest.json. / 各行は型番と man
 
 - SPCP131805 r1: added
 - SPCP131813 r1: added
+- WPCP203013 r1: added
 
 ## 2026-12-01
 

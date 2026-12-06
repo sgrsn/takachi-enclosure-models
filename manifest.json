@@ -15672,6 +15672,348 @@
           "sha256": "5d6dfdcbb037caaa976e17454acd83b0b7e15e9933339d4ac7fa025f8ce2fed6"
         }
       ]
+    },
+    "WPCP203013": {
+      "revision": "r1",
+      "series": "WPCP",
+      "source": {
+        "commit": "50fe8db1e1c7c8ff30f38cf86e39313974609bcf",
+        "verified": "2026-12-07",
+        "drawing_date": "2025-12-01"
+      },
+      "catalog_dimensions": {
+        "W": {
+          "mm": 200.0,
+          "axis": "Y"
+        },
+        "D": {
+          "mm": 300.0,
+          "axis": "X"
+        },
+        "H": {
+          "mm": 132.0,
+          "axis": "Z"
+        }
+      },
+      "overall_bbox": {
+        "min": [
+          -150.0,
+          -120.67,
+          0.0
+        ],
+        "max": [
+          150.0,
+          113.0,
+          132.076
+        ]
+      },
+      "hinge": {
+        "point_mm": [
+          0.0,
+          108.75,
+          103.14
+        ],
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "max_open_deg": null
+      },
+      "variants": [
+        {
+          "model": "WPCP203013G",
+          "color": {
+            "en": "White gray",
+            "ja": "ホワイトグレー"
+          },
+          "parts": [
+            {
+              "name": "WPCP203013G_Base",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_TopCover",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_Gasket",
+              "color": "#202020",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_HingeBase_1",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_HingeCover_1",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_HingeBase_2",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_HingeCover_2",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_LatchKeeper_1",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_LatchLever_1",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_LatchBase_1",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_LatchKeeper_2",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_LatchLever_2",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_LatchBase_2",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_HingeScrew_1",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_HingeScrew_2",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_HingeScrew_3",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_HingeScrew_4",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_HingeScrew_5",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_HingeScrew_6",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_HingeScrew_7",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_HingeScrew_8",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_LatchScrew_1",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_LatchScrew_2",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_LatchScrew_3",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_LatchScrew_4",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_LatchScrew_5",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013G_LatchScrew_6",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/WPCP/WPCP203013/WPCP203013G.step",
+          "sha256": "5b9adc6fa99ecaab61b94ef436ce1a62faee57883bbd8bf457a4a7254f9e9f2f"
+        },
+        {
+          "model": "WPCP203013T",
+          "color": {
+            "en": "Clear cover",
+            "ja": "透明カバー"
+          },
+          "parts": [
+            {
+              "name": "WPCP203013T_Base",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_TopCover",
+              "color": "#E8F2FA",
+              "alpha": 0.35
+            },
+            {
+              "name": "WPCP203013T_Gasket",
+              "color": "#202020",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_HingeBase_1",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_HingeCover_1",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_HingeBase_2",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_HingeCover_2",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_LatchKeeper_1",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_LatchLever_1",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_LatchBase_1",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_LatchKeeper_2",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_LatchLever_2",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_LatchBase_2",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_HingeScrew_1",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_HingeScrew_2",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_HingeScrew_3",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_HingeScrew_4",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_HingeScrew_5",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_HingeScrew_6",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_HingeScrew_7",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_HingeScrew_8",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_LatchScrew_1",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_LatchScrew_2",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_LatchScrew_3",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_LatchScrew_4",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_LatchScrew_5",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            },
+            {
+              "name": "WPCP203013T_LatchScrew_6",
+              "color": "#B4B4B4",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/WPCP/WPCP203013/WPCP203013T.step",
+          "sha256": "718b2097c03680028ede6f731ef572592ab9a0ded8e04dcea1b27eb6a6e6ce45"
+        }
+      ]
     }
   }
 }
