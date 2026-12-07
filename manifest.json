@@ -15335,6 +15335,96 @@
         }
       ]
     },
+    "SPCP131304": {
+      "revision": "r1",
+      "series": "SPCP",
+      "source": {
+        "commit": "fd7ae1c514aab6be2507c72a683520efc24cfe35",
+        "verified": "2026-12-07",
+        "drawing_date": "2025-11-19"
+      },
+      "catalog_dimensions": {
+        "W": {
+          "mm": 125.0,
+          "axis": "Y"
+        },
+        "D": {
+          "mm": 125.0,
+          "axis": "X"
+        },
+        "H": {
+          "mm": 35.0,
+          "axis": "Z"
+        }
+      },
+      "overall_bbox": {
+        "min": [
+          -62.5,
+          -62.5,
+          -1.0
+        ],
+        "max": [
+          62.5,
+          62.5,
+          34.0
+        ]
+      },
+      "hinge": null,
+      "variants": [
+        {
+          "model": "SPCP131304G",
+          "color": {
+            "en": "White gray",
+            "ja": "ホワイトグレー"
+          },
+          "parts": [
+            {
+              "name": "SPCP131304G_Base",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "SPCP131304G_TopCover",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "SPCP131304G_Gasket",
+              "color": "#202020",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/SPCP/SPCP131304/SPCP131304G.step",
+          "sha256": "afef11af192090933aa7cbdeb9384dca26b6f5ac3a3414589f4c8e09e2b91d1f"
+        },
+        {
+          "model": "SPCP131304T",
+          "color": {
+            "en": "Clear cover",
+            "ja": "透明カバー"
+          },
+          "parts": [
+            {
+              "name": "SPCP131304T_Base",
+              "color": "#D9D9D2",
+              "alpha": 1.0
+            },
+            {
+              "name": "SPCP131304T_TopCover",
+              "color": "#E8F2FA",
+              "alpha": 0.35
+            },
+            {
+              "name": "SPCP131304T_Gasket",
+              "color": "#202020",
+              "alpha": 1.0
+            }
+          ],
+          "step": "models/SPCP/SPCP131304/SPCP131304T.step",
+          "sha256": "4fb43849f0d7822cba914ba541d0087ad5ee2e5114c3103388f08902a931a5cf"
+        }
+      ]
+    },
     "SPCP131305": {
       "revision": "r1",
       "series": "SPCP",
