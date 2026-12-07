@@ -7,6 +7,7 @@ Each line is a model and its revision in manifest.json. / 各行は型番と man
 - BCAP282813 r1: added
 - BCAR282813 r1: added
 - BCPC282813 r1: added
+- BCPK282813 r1: added
 - SPCP081304 r1: added
 - SPCP081305 r1: added
 - SPCP131313 r1: added
