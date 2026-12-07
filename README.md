@@ -45,6 +45,7 @@ Hinge axes, opening angles and revisions are in [manifest.json](manifest.json); 
 | [BCAP192814](models/BCAP/BCAP192814/) | 190 × 280 × 141 | White gray<br>Clear cover | [BCAP192814G](models/BCAP/BCAP192814/BCAP192814G.step)<br>[BCAP192814T](models/BCAP/BCAP192814/BCAP192814T.step) |
 | [BCAP212110](models/BCAP/BCAP212110/) | 210 × 210 × 100 | White gray<br>Clear cover | [BCAP212110G](models/BCAP/BCAP212110/BCAP212110G.step)<br>[BCAP212110T](models/BCAP/BCAP212110/BCAP212110T.step) |
 | [BCAP212113](models/BCAP/BCAP212113/) | 210 × 210 × 130 | White gray<br>Clear cover | [BCAP212113G](models/BCAP/BCAP212113/BCAP212113G.step)<br>[BCAP212113T](models/BCAP/BCAP212113/BCAP212113T.step) |
+| [BCAP282813](models/BCAP/BCAP282813/) | 280 × 280 × 130.5 | White gray<br>Clear cover | [BCAP282813G](models/BCAP/BCAP282813/BCAP282813G.step)<br>[BCAP282813T](models/BCAP/BCAP282813/BCAP282813T.step) |
 | [BCAP303015](models/BCAP/BCAP303015/) | 300 × 300 × 151 | White gray<br>Clear cover | [BCAP303015G](models/BCAP/BCAP303015/BCAP303015G.step)<br>[BCAP303015T](models/BCAP/BCAP303015/BCAP303015T.step) |
 | [BCAP303018](models/BCAP/BCAP303018/) | 300 × 300 × 181 | White gray<br>Clear cover | [BCAP303018G](models/BCAP/BCAP303018/BCAP303018G.step)<br>[BCAP303018T](models/BCAP/BCAP303018/BCAP303018T.step) |
 | [BCAP304012](models/BCAP/BCAP304012/) | 300 × 400 × 120 | White gray<br>Clear cover | [BCAP304012G](models/BCAP/BCAP304012/BCAP304012G.step)<br>[BCAP304012T](models/BCAP/BCAP304012/BCAP304012T.step) |
