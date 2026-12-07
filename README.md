@@ -131,6 +131,7 @@ Hinge axes, opening angles and revisions are in [manifest.json](manifest.json); 
 | [SPCP131306](models/SPCP/SPCP131306/) | 125 × 125 × 60 | White gray<br>Clear cover | [SPCP131306G](models/SPCP/SPCP131306/SPCP131306G.step)<br>[SPCP131306T](models/SPCP/SPCP131306/SPCP131306T.step) |
 | [SPCP131308](models/SPCP/SPCP131308/) | 125 × 125 × 75 | White gray<br>Clear cover | [SPCP131308G](models/SPCP/SPCP131308/SPCP131308G.step)<br>[SPCP131308T](models/SPCP/SPCP131308/SPCP131308T.step) |
 | [SPCP131310](models/SPCP/SPCP131310/) | 125 × 125 × 100 | White gray<br>Clear cover | [SPCP131310G](models/SPCP/SPCP131310/SPCP131310G.step)<br>[SPCP131310T](models/SPCP/SPCP131310/SPCP131310T.step) |
+| [SPCP131313](models/SPCP/SPCP131313/) | 125 × 125 × 125 | White gray<br>Clear cover | [SPCP131313G](models/SPCP/SPCP131313/SPCP131313G.step)<br>[SPCP131313T](models/SPCP/SPCP131313/SPCP131313T.step) |
 | [SPCP131804](models/SPCP/SPCP131804/) | 125 × 175 × 35 | White gray<br>Clear cover | [SPCP131804G](models/SPCP/SPCP131804/SPCP131804G.step)<br>[SPCP131804T](models/SPCP/SPCP131804/SPCP131804T.step) |
 | [SPCP131805](models/SPCP/SPCP131805/) | 125 × 175 × 50 | White gray<br>Clear cover | [SPCP131805G](models/SPCP/SPCP131805/SPCP131805G.step)<br>[SPCP131805T](models/SPCP/SPCP131805/SPCP131805T.step) |
 | [SPCP131806](models/SPCP/SPCP131806/) | 125 × 175 × 60 | White gray<br>Clear cover | [SPCP131806G](models/SPCP/SPCP131806/SPCP131806G.step)<br>[SPCP131806T](models/SPCP/SPCP131806/SPCP131806T.step) |
